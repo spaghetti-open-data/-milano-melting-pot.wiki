@@ -1,6 +1,6 @@
 Il comune di Milano ha rilasciato un dataset sulla [popolazione residente divisa per cittadinanza e quartiere](http://dati.comune.milano.it/dataset/ds27-popolazione-residenti-cittadinanza-quartiere-serie-storica). Contiene informazioni sulla popolazione residente, per quartieri e età (attenzione: non *fasce* di età, proprio età puntuale), quartiere per quartiere e nazionalità per nazionalità. Le nazionalità presenti sono 176; i quartieri, 88; gli anni, 20. 
 
-Inoltre, il Comune ha rilasciato un dataset sugli alunni della scuola primaria, divisi per quartiere e luogo di nascita. 
+Inoltre, il Comune ha rilasciato un dataset sugli [alunni della scuola primaria, divisi per quartiere e luogo di nascita](http://dati.comune.milano.it/dataset/ds224-istruzione-formazione-infanzia-caratteristiche-struttura-alunni). 
 
 Usiamo questi dataset per studiare:
 
