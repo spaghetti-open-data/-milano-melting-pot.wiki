@@ -1,6 +1,6 @@
 Rappresentiamo la segregazione urbana con l'entropia di Shannon, cioè
 
-    H_res = sum_i[p_i * (1/log(p_i)]
+    H_res = - sum_i[p_i * (1/log(p_i)]
 
 dove `p_i`rappresenta la proporzione di immigrati dell'etnia `i` in quel quartiere e in quell'anno.
 
