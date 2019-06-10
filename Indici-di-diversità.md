@@ -10,8 +10,9 @@ Se invece nel quartiere vivono persone di diverse nazionalità in proporzione id
 
 Questo lascia aperto il problema di come valutare i valori intermedi tra 0 e 1. Un indice di diversità di '.3 è alto o basso? Rispetto a che cosa? Una soluzione semplice è quella di calcolare il valore dello stesso indice per l'intera città di Milano, e usarlo per normalizzare i valori dei singoli quartieri. L'indice normalizzato `H_rn(quartiere) = H_res(quartiere) - H_res(Milano)` assume valori teorici tra `-1` e `+1`. `-1 < H_rn < 0` indica un quartiere meno diverso della media cittadina. `H_rn = 0` indica una diversità per provenienza esattamente uguale a quella cittadina. `0 < H_rn < 1` indica un quartiere in cui la popolazione è più mista rispetto alla media cittadina.
 
-Nota: preferisco normalizzare per somma algebrica invece che per rapporto. Con una normalizzazione per rapporto mi troverei con valori teorici molto asimmetrici intorno al valore centrale, per esempio da 0 (segregazione completa nel quartiere, città senza nessuna segregazione) a infinito (quartiere senza segregazione, città segregata).
+**Nota**: preferisco normalizzare per somma algebrica invece che per rapporto. Con una normalizzazione per rapporto mi troverei con valori teorici molto asimmetrici intorno al valore centrale, per esempio da 0 (segregazione completa nel quartiere, città senza nessuna segregazione) a infinito (quartiere senza segregazione, città segregata).
 
+**Altra nota**: prendendo come riferimento l'intera Milano, l'entropia interpretata come indice di diversità è aumentata molto nel periodo studiato, da `0.17` nel 1999 a `0.35` nel 2018. Questo suggerisce di mantenere, per ciascun quartiere e per ciascun anno, sia il valore assoluto `H_res` che quello normalizzato `H_rn`. Il primo serve a tracciare l'evoluzione del quartiere negli anni; il secondo a posizionarlo rispetto alla città. 
 
 `H_res` indica dunque la diversità del quartiere, riferita alla residenza. Costruiamo poi un indice analogo, `H_scu`, che indica la diversità scolastica. A questo punto, l'espressione
 
